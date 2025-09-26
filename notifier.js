@@ -1,11 +1,14 @@
 const axios = require("axios"); 
 
+
+const SLACK_WEBHOOK_URL = process.env.SLACK_WEBHOOK_URL;
+
 // Send notification to Slack channel via incoming webhook
 async function notifySlack(subject, sender, accountId, uid) {
   try {
     // Post a formatted message to Slack
     await axios.post(
-      "https://hooks.slack.com/services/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",
+      SLACK_WEBHOOK_URL,
       {
         text: `📩 *Interested Lead Detected!*\n\n*Subject:* ${subject}\n*From:* ${sender}\n*Account:* ${accountId}\n*UID:* ${uid}`,
       }
