@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Email Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Add Email Account</h2>
+
+    <div class="form-group">
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+    </div>
+
+    <div class="form-group">
+      <label for="password">Password:</label>
+      <input type="password" id="password" placeholder="Enter your password" required>
+    </div>
+
+    <button id="addBtn">Add Account</button>
+
+    <div id="response"></div>
+  </div>
+
+  <h2>📥 Stored Emails</h2>
+
+  <div class="filters">
+  <label for="filterAccount">Account:</label>
+  <input type="text" id="filterAccount" placeholder="Enter account email">
+
+  <label for="filterFolder">Folder:</label>
+  <input type="text" id="filterFolder" placeholder="Enter folder (e.g. INBOX)">
+
+  <label for="searchText">Search Text:</label>
+  <input type="text" id="searchText" placeholder="Enter text to search">
+</div>
+
+<button id="fetchBtn">Fetch Emails</button>
+<button id="searchBtn">Search</button>
+
+
+  <button id="fetchBtn">Fetch Emails</button>
+
+  <table id="emailsTable">
+    <thead>
+      <tr>
+        <th>Account</th>
+        <th>Folder</th>
+        <th>From</th>
+        <th>Subject</th>
+        <th>Date</th>
+        <th>Category</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Rows added dynamically -->
+    </tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
